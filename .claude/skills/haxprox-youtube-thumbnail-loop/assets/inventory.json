@@ -6369,8 +6369,8 @@
     },
     {
       "path": "scripts/package_skill.py",
-      "bytes": 1241,
-      "sha256": "350d243e8e285b13493f28625cf88898df3414c4d2028935fa4090320beb8f84"
+      "bytes": 2103,
+      "sha256": "b70195d9c12080afbc3eb5564ca1f6ad937c2435824dfbfeeb4431c49edb247f"
     },
     {
       "path": "scripts/prepare_delivery.py",
@@ -6379,19 +6379,19 @@
     },
     {
       "path": "scripts/refresh_inventory.py",
-      "bytes": 1537,
-      "sha256": "f0321dd97ec49aa56ee9e957a5125ff6873b9f5261208316f8ac8dacdc0cfd70"
+      "bytes": 1804,
+      "sha256": "05c31c509ad52a93f7ac00c5f670a0df70f2cae547ff8b477bd3a04e038a395a"
     },
     {
       "path": "scripts/validate_package.py",
-      "bytes": 6260,
-      "sha256": "29260068f659375d47bde5a5ad4e729174c8277208bfc461566e1118204d9744"
+      "bytes": 7862,
+      "sha256": "75ee524f121414ce84f57ac3d15dbc11e70d794d883e7ba165479ab8e75fba77"
     },
     {
       "path": "SKILL.md",
-      "bytes": 8481,
-      "sha256": "981a8db44f95537a9ef2a6a3bdc4336704b1a38dc3527fab15e3730aae315dd7"
+      "bytes": 8880,
+      "sha256": "d7074c7b4a2379a8e869a5e9028dac7dedfe70d1ee1520eb47023e1cca7ca7d2"
     }
   ],
-  "date": "2026-11-05"
+  "date": "2026-12-14"
 }
